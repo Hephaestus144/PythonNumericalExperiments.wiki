@@ -1,7 +1,6 @@
 ### Updating Spyder
 
-Try:
-
+Try:<br/>
 `conda update spyder`
 
 If that fails then try:<br/>
