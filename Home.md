@@ -9,4 +9,10 @@ If that fails then try:<br/>
 `conda install spyder`
 
 ### To Do
-- [ ] Test
+- [ ] Kalman filter
+- [ ] Schrodinger equation
+- [ ] Monte Carlo stock price
+- [ ] GUI
+- [ ] Graph Algorithms
+- [ ] Mandelbrot set
+- [ ] Hidden Markov Model
