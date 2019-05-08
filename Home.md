@@ -7,3 +7,6 @@ If that fails then try:<br/>
 `conda remove spyder`<br/>
 `conda install spyder-kernels=0.*`<br/>
 `conda install spyder`
+
+### To Do
+- [ ] Test
