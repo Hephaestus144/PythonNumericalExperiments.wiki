@@ -4,10 +4,7 @@ Try:
 
 `conda update spyder`
 
-If that fails then try:
-
-`conda remove spyder`
-
-`conda install spyder-kernels=0.*`
-
+If that fails then try:<br/>
+`conda remove spyder`<br/>
+`conda install spyder-kernels=0.*`<br/>
 `conda install spyder`
