@@ -8,6 +8,8 @@ If that fails then try:<br/>
 `conda install spyder-kernels=0.*`<br/>
 `conda install spyder`
 
+***
+
 ### To Do
 - [ ] Kalman filter
 - [ ] Schrodinger equation
@@ -16,3 +18,6 @@ If that fails then try:<br/>
 - [ ] Graph Algorithms
 - [ ] Mandelbrot set
 - [ ] Hidden Markov Model
+- [ ] Jupyter notebooks
+- [ ] Web scraping
+- [ ] Elo model
