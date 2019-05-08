@@ -11,6 +11,8 @@ If that fails then try:<br/>
 ***
 
 ### To Do
+- [ ] Parametric plot
+- [ ] Epicycloid
 - [ ] Kalman filter
 - [ ] Schrodinger equation
 - [ ] Monte Carlo stock price
