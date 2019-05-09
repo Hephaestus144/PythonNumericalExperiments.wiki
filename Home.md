@@ -23,3 +23,4 @@ If that fails then try:<br/>
 - [ ] Jupyter notebooks
 - [ ] Web scraping
 - [ ] Elo model
+- [ ] Machine learning (?) to merge incongruous data tables
