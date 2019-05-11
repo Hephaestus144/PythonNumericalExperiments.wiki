@@ -9,7 +9,11 @@ If that fails then try:<br/>
 `conda install spyder`
 
 ***
+### Troubleshooting PyCharm
+#### Numpy not found
+Add Anaconda scripts path to environment path variable. 
 
+***
 ### To Do
 - [ ] Parametric plot
 - [ ] Epicycloid
