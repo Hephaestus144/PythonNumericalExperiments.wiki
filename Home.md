@@ -15,6 +15,8 @@ Add Anaconda scripts path to environment path variable.
 
 ***
 ### To Do
+- [x] 2D vector plot
+- [ ] 3D vector plot
 - [ ] Parametric plot
 - [ ] Epicycloid
 - [ ] Kalman filter
