@@ -30,3 +30,4 @@ Add Anaconda scripts path to environment path variable.
 - [ ] Web scraping
 - [ ] Elo model
 - [ ] Machine learning (?) to merge incongruous data tables
+- [ ] Deep learning with PyTorch
